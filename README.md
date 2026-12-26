@@ -1,8 +1,9 @@
 # 👋 Hi, I'm Rishabh Singh! (@rishabh1528)
 
-🛡️ **B.Tech CSIT student passionate about Cybersecurity, Cloud Security, and AI**
-🎯 **Google Summer of Code 2027 Aspirant** | Target Orgs: OWASP, Honeynet Project, CNCF
-🚀 **Building:** Trident-R (Automated threat hunting & scan orchestration)
+- 🛡️ **B.Tech CSIT student passionate about Cybersecurity, Cloud Security, and AI**
+- 🎯 **Google Summer of Code 2027 Aspirant** | Target Orgs: OWASP, Honeynet Project, CNCF
+- 🚀 **Building:** Trident-R (Automated threat hunting & scan orchestration)
+
 
 ---
 
